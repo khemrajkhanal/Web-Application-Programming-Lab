@@ -1,68 +1,75 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WebPage</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-    <header>
+  <header>
     <h1>Khem Raj Khanal</h1>
-    <p> Web Developer | UI/UX Desginer</p>
+    <p>Computer Engineer | Web Developer in Training</p>
     <nav>
-        <a href="#about">About </a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
     </nav>
-    </header>
-    <main>
-        <section id ="about">
-            <h2>About Me</h2>
-            <img src="photo.jpg" alt="Khem Raj Khanal" width="200">
-            <p>Hi, I'm Khem Raj Khanal, a passionate web developer and UI/UX designer. I specialize in creating user-friendly and visually appealing websites that provide an exceptional user experience.</p>  
-            <h2>Skills</h2>
-            <ul>
-                <li>HTML, CSS, JavaScript</li>
-                <li>Responsive Web Design</li>
-                <li>UI/UX Design Principles</li>
-                <li>Front-end Frameworks (e.g., React, Angular)</li>
-                <li>Version Control (Git)</li>
-            </ul>
-        </section>
-        <section id="projects">
-            <h2>Projects</h2>
-                <article>
-                    <h3>Project 1: IDM-GPT</h3>
-                    <p> This project analyze the traffic in differnt parts of kathmandu Valley.</p>
-                    <a href="github.com/khemraj-khanal/idm-gpt">View on GitHub</a>
-                </article>
+  </header>
 
-                <article>
-                    <h3>Project 2: Protfolio</h3>
-                    <p> This is my Protfolio Website that showcase my projects and skills.</p>
-                    <a href="github.com/khemraj-khanal/protfolio">View on GitHub</a>
-                </article>
-
-                <article>
-                    <h3>Project 3: Student Score Prediction</h3>
-                    <p> This project shows the how student is doing well based on his different activities.</p>
-                    <a href="github.com/khemraj-khanal/std">View on GitHub</a>
-                </article>     
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <img src="photo.jpg" alt="Profile photo" width="150">
+      <p>I am a computer engineer learning web development. This page is my first project.</p>
+      <h3>Skills</h3>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Python</li>
+      </ul>
     </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <article>
+        <h3>Project One</h3>
+        <p>A short description of the first project.</p>
+        <a href="#">View project</a>
+      </article>
+
+      <article>
+        <h3>Project Two</h3>
+        <p>A short description of the second project.</p>
+        <a href="#">View project</a>
+      </article>
+
+      <article>
+        <h3>Project Three</h3>
+        <p>A short description of the third project.</p>
+        <a href="#">View project</a>
+      </article>
+    </section>
+
     <section id="contact">
-        <h2>Contact</h2>
-        <form action="submit_form.php" method="post">
-            <label for="name">Name:</label>
-            <input type="text" id="name" name="name" required>
-            <label for="email">Email:</label>
-            <input type="email" id="email" name="email" required>
-            <label for="message">Message:</label>
-            <textarea id="message" name="message" rows="4" required></textarea>
-            <button type="submit">Send</button>
-        </form>
-    </main>
-    <footer>
-        <p>&copy; 2026 Khem Raj Khanal. All rights reserved.</p>
-    </footer>
+      <h2>Contact</h2>
+      <form action="#" method="post">
+        <label for="cname">Name</label>
+        <input type="text" id="cname" name="name" required>
+
+        <label for="cemail">Email</label>
+        <input type="email" id="cemail" name="email" required>
+
+        <label for="cmsg">Message</label>
+        <textarea id="cmsg" name="message" rows="4"></textarea>
+
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Your Name</p>
+  </footer>
 </body>
 </html>
