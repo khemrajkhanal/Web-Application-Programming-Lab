@@ -58,9 +58,9 @@ h2, h3 {
 
 /* Profile image */
 img {
-    width: 120px;
-    height: 120px;
-    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    border-radius: 70%;
 }
 
 /* Education */
@@ -93,10 +93,10 @@ th, td {
 
 /* Contact form */
 input, select, textarea {
-    /* width: 100%;
+    width: 100%;
     padding: 8px;
     margin-top: 5px;
-    border: 1px solid #ccc; */
+    border: 1px solid #ccc;
 }
 
 input:focus, select:focus, textarea:focus {
