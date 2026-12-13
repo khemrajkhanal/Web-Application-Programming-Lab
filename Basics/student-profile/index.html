@@ -4,8 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Student Profile</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body id="top">
+
+<div class="page-layout">
+
+    <div class="left-column">
 
     <header>
         <h1>Asha Sharma</h1>
@@ -21,7 +26,7 @@
     <main>
         <section id="about">
             <h2>About Me</h2>
-            <img src="images/photo.jpg" alt="Profile photo " width="150">
+            <img src="images/photo.jpg" alt="Profile photo" width="150">
             <p>
                 I am a third-year computer engineering student. I enjoy solving problems with code and I am learning web development this semester. In my free time I like music and basketball.
             </p>
@@ -32,7 +37,7 @@
 
         <section id="education">
             <h2>Education</h2>
-            <table border="1">
+            <table>
                 <thead>
                     <tr>
                         <th>Level</th>
@@ -62,22 +67,29 @@
 
         <section id="interests">
             <h2>Interests and Goals</h2>
-            <h3>My hobbies</h3>
-            <ul>
-                <li>Playing basketball</li>
-                <li>Listening to music</li>
-                <li>Reading tech blogs</li>
-                <li>Photography</li>
-            </ul>
-
-            <h3>My goals this semester</h3>
-            <ol>
-                <li>Build my own portfolio website</li>
-                <li>Learn JavaScript properly</li>
-                <li>Finish the web project on time</li>
-            </ol>
+            <div>
+                <h3>My hobbies</h3>
+                <ul>
+                    <li>Playing basketball</li>
+                    <li>Listening to music</li>
+                    <li>Reading tech blogs</li>
+                    <li>Photography</li>
+                </ul>
+            </div>
+            <div>
+                <h3>My goals this semester</h3>
+                <ol>
+                    <li>Build my own portfolio website</li>
+                    <li>Learn JavaScript properly</li>
+                    <li>Finish the web project on time</li>
+                </ol>
+            </div>
         </section>
+    </main>
 
+    </div>
+
+    <div class="right-column">
         <section id="contact">
             <h2>Contact Me</h2>
             <form method="post">
@@ -85,12 +97,10 @@
                     <label for="fullname">Full name:</label>
                     <input type="text" id="fullname" name="fullname" required>
                 </p>
-
                 <p>
                     <label for="email">Email:</label>
                     <input type="email" id="email" name="email" required>
                 </p>
-
                 <p>
                     <label for="phone">Phone (10 digits):</label>
                     <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" maxlength="10" required>
@@ -140,11 +150,13 @@
                 </p>
             </form>
         </section>
-    </main>
 
-    <footer>
-        <p>&copy; 2026 Asha Sharma | <a href="#top">Back to top</a></p>
-    </footer>
+        <footer>
+            <p>&copy; 2026 Asha Sharma | <a href="#top">Back to top</a></p>
+        </footer>
+    </div>
+
+</div>
 
 </body>
 </html>
